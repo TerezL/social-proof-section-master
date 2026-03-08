@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "League Spartan", sans-serif;
+    font-size: 1rem;
+    
+}
+body{
+    display: grid;
+    margin: 2rem;
+    background: url("images/bg-pattern-top-mobile.svg") no-repeat top left, url("images/bg-pattern-bottom-mobile.svg") no-repeat bottom right;
+
+}   
+h1{
+    color: hsl(300, 43%, 22%);
+    text-align: center;
+    margin: auto 3rem;
+    font-size: 3rem;
+}
+p{
+    color: hsl(300, 43%, 22%);
+    text-align: center;
+    margin: 1rem;
+}
+.rating{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    gap: .5rem;
+    color: hsl(300, 43%, 22%);
+    background-color: hsl(300, 24%, 96%);
+    border-radius: .5rem;
+    padding: 1rem;
+}
+.rating p{
+    margin: 0;
+    font-weight: 700;
+}
+.review{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    gap: .5rem;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(300, 43%, 22%);
+    border-radius: .5rem;
+    padding: 2rem;
+}
+.review h2{
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.review p{
+    color: hsl(0, 0%, 100%);
+    text-align: left;
+    margin: 1rem 0;
+    padding: 0;
+    line-height: 1.5rem;
+}
+.review h3{
+    color: hsl(333, 80%, 67%);
+    font-weight: 400;
+}
+.review img{
+    border-radius: 50%;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    body{
+        background: url("images/bg-pattern-top-desktop.svg") no-repeat top left, url("images/bg-pattern-bottom-desktop.svg") no-repeat bottom right;
+        margin: 2rem auto;
+        align-items: center;
+        width: 80%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+    .reviews { 
+        grid-column: span 2 / span 2; 
+    }
+    .text p, h1{
+        margin: 0;
+        padding: 1rem 8rem 1rem 1rem;
+        text-align: left;
+    }
+    .rating{
+        flex-direction: row;
+        justify-content: center;
+        width: 70%;
+    }
+    .r2{
+        margin-left: 3rem;
+    }
+    .r3{
+        margin-left: 6rem;
+    }
+    .review{
+        flex-direction: column;
+        justify-content: center;
+        height: 20rem;
+    }
+    .reviews{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+    }
+    .v2{
+        margin-top: 3rem;
+    }
+    .v3{
+        margin-top: 6rem;
+    }
+
+
+}
